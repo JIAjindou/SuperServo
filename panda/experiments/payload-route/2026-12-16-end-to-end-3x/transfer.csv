@@ -1,0 +1,5 @@
+﻿run,mode,speed,wall_mm,start_x,start_y,goal_x,goal_y,has_plan,first_plan_sha256,duplicate_full_plan,grab_xy_error,open_xy_error,grab_to_old,open_to_old,grab_to_prev,open_to_prev,localization_pass,highest_mm,nearest_y,nearest_z,nearest_input_s,has_455,has_575,has_600,has_260,old_row7
+b3_01,FF,3,440,465,-225,450,195,1,faaa8e89a1b11a87a13f54a8de859b50b1f9cb6f5a3502a7520f153d7aa0a62f,0,10.3019,0.0,43.1408,40.3113,,,0,505.0,0.0,505.0,1.5,0,0,0,0,0
+b3_02,CTC,3,396,445,-176,511,169,1,db758488e8ac48ed995c31c61d05cf663b80fd8c608c917b0ba6235249c48a2f,0,0.0,0.0,51.0,37.4433,52.9245,66.3099,1,460.0,0.0,460.0,1.2,0,0,0,0,0
+b3_03,PD,3,298,512,-165,522,231,1,7d2202be643f6e11d80fbb8eb35dc941e552ae59097cd4b07a69489e1d1d83de,0,0.6403,0.4123,41.9453,44.7724,68.4559,62.941,1,390.0,0.0,390.0,1.5,0,0,0,0,0
+b3_04,NDO,3,344,526,-206,476,235,1,b5e42a77f55a44082ff2939b6dd4d302dd643652502fcc41eb9e745e6a131b8a,0,0.922,0.7,35.576,37.4418,42.8515,45.4763,1,455.0,-50.0,455.0,1.1,1,0,0,0,0

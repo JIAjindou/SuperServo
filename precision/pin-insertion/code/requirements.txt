@@ -1,0 +1,7 @@
+mujoco==4.1.0
+numpy==2.4.6
+moderngl==5.13.0
+Pillow==13.0.0
+trimesh==5.2.5
+imageio-ffmpeg==0.8.2
+shapely==2.2.0

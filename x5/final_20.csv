@@ -1,0 +1,21 @@
+run_order,group,task,source_batch,method,live_reason,live_score,reviewed_score,samples,repository_video_path
+1,6,fill_egg_holder,640a74,Skydive JOG,timeout,0,0,89922,experiments/x5-pilot/2026-12-16/Fill Egg Holder/2026-12-16_20-35-53_Fill Egg Holder_640a74/01_A_0663a8d6.mp4
+2,6,fill_egg_holder,640a74,PD,success,100,100,51955,experiments/x5-pilot/2026-12-16/Fill Egg Holder/2026-12-16_20-35-53_Fill Egg Holder_640a74/02_PD_5b23c57d.mp4
+3,6,fill_egg_holder,640a74,PD + FF,success,100,100,37245,experiments/x5-pilot/2026-12-16/Fill Egg Holder/2026-12-16_20-35-53_Fill Egg Holder_640a74/03_FF_a10f0469.mp4
+4,6,fill_egg_holder,640a74,CTC,success,100,100,35170,experiments/x5-pilot/2026-12-16/Fill Egg Holder/2026-12-16_20-35-53_Fill Egg Holder_640a74/04_CTC_b49a7795.mp4
+5,6,fill_egg_holder,640a74,CTC + NDO,success,100,100,31955,experiments/x5-pilot/2026-12-16/Fill Egg Holder/2026-12-16_20-35-53_Fill Egg Holder_640a74/05_NDO_593fa6da.mp4
+6,7,insert_tubes,640a74,Skydive JOG,timeout,2,2,89869,experiments/x5-pilot/2026-12-16/Insert Tubes/2026-12-16_20-44-21_Insert Tubes_640a74/06_A_53b0b7ec.mp4
+7,7,insert_tubes,640a74,PD,success,100,100,26435,experiments/x5-pilot/2026-12-16/Insert Tubes/2026-12-16_20-44-21_Insert Tubes_640a74/07_PD_432573f8.mp4
+8,7,insert_tubes,640a74,PD + FF,success,100,100,19300,experiments/x5-pilot/2026-12-16/Insert Tubes/2026-12-16_20-44-21_Insert Tubes_640a74/08_FF_15a8d2e4.mp4
+9,7,insert_tubes,640a74,CTC,success,100,100,17770,experiments/x5-pilot/2026-12-16/Insert Tubes/2026-12-16_20-44-21_Insert Tubes_640a74/09_CTC_0e18bbf1.mp4
+10,7,insert_tubes,640a74,CTC + NDO,success,100,100,24275,experiments/x5-pilot/2026-12-16/Insert Tubes/2026-12-16_20-44-21_Insert Tubes_640a74/10_NDO_ec279804.mp4
+11,10,stacked_bridge,91801a,Skydive JOG,timeout,35,35,89907,experiments/x5-pilot/2026-12-16/Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/01_A_2b6d7c3d.mp4
+12,10,stacked_bridge,91801a,PD,success,100,100,24000,experiments/x5-pilot/2026-12-16/Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/02_PD_6a6a1989.mp4
+13,10,stacked_bridge,91801a,PD + FF,success,100,100,17680,experiments/x5-pilot/2026-12-16/Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/03_FF_5a050267.mp4
+14,10,stacked_bridge,91801a,CTC,success,100,100,16810,experiments/x5-pilot/2026-12-16/Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/04_CTC_5af54c7d.mp4
+15,10,stacked_bridge,91801a,CTC + NDO,success,100,100,16390,experiments/x5-pilot/2026-12-16/Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/05_NDO_880bcb3a.mp4
+16,11,narrow_pen_holder,91801a,Skydive JOG,timeout,0,0,90000,experiments/x5-pilot/2026-12-16/Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/06_A_1cd4917e.mp4
+17,11,narrow_pen_holder,91801a,PD,timeout,0,0,89940,experiments/x5-pilot/2026-12-16/Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/07_PD_4fe62aaa.mp4
+18,11,narrow_pen_holder,91801a,PD + FF,timeout,0,0,89837,experiments/x5-pilot/2026-12-16/Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/08_FF_67d50a61.mp4
+19,11,narrow_pen_holder,91801a,CTC,timeout,0,0,89928,experiments/x5-pilot/2026-12-16/Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/09_CTC_5301a7bb.mp4
+20,11,narrow_pen_holder,b35b80,CTC + NDO,timeout,10,80,89803,experiments/x5-pilot/2026-12-16/Narrow Pen Holder/2026-12-16_22-01-38_Narrow Pen Holder_b35b80/01_NDO_b493e585.mp4

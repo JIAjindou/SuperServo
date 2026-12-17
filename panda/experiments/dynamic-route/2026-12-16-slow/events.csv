@@ -1,0 +1,131 @@
+﻿phase,run,mode,source,event,wall_s,wall_from_route_s,sim_s,state,target,patch,row_number,height_mm,message
+formal,slow_01_PD,PD,live,route,22.639172,0.0,0.0,,,,,,
+formal,slow_01_PD,PD,live,reached,26.369625,3.730453,0.3,,,,1,,
+formal,slow_01_PD,PD,live,reached,29.069166,6.429993,0.516,,,,2,,
+formal,slow_01_PD,PD,live,reached,31.369741,8.730569,0.7,,,,3,,
+formal,slow_01_PD,PD,live,reached,34.069333,11.43016,0.916,,,,4,,
+formal,slow_01_PD,PD,live,grip,34.069468,11.430296,0.916,,,,,,
+formal,slow_01_PD,PD,live,gate_onset,47.618363,24.97919,2.0,,,,,,
+formal,slow_01_PD,PD,live,reached,47.819482,25.18031,2.016,,,,5,,
+formal,slow_01_PD,PD,live,rgbd_detection,49.587569,26.948396,2.156,,,,,326,
+formal,slow_01_PD,PD,ui,click,49.789538,27.150366,2.166,MOVING   5 / 12,Entry,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_01_PD,PD,ui,patch_focus,49.789658,27.150486,2.166,MOVING   5 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_01_PD,PD,ui,patch_return,51.419955,28.780782,2.298,MOVING   5 / 12,,7 490 0 575 2.60 pass,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_01_PD,PD,live,revision,51.42066,28.781487,2.304,,,,,,
+formal,slow_01_PD,PD,ui,patch_feedback,51.421326,28.782153,2.298,MOVING   5 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,slow_01_PD,PD,live,reached,54.494496,31.855323,2.55,,,,6,,
+formal,slow_01_PD,PD,live,reached,65.31944,42.680268,3.416,,,,7,,
+formal,slow_01_PD,PD,live,reached,76.144636,53.505463,4.282,,,,8,,
+formal,slow_01_PD,PD,live,reached,82.81774,60.178568,4.816,,,,9,,
+formal,slow_01_PD,PD,live,reached,87.814852,65.17568,5.216,,,,10,,
+formal,slow_01_PD,PD,live,grip,87.814932,65.17576,5.216,,,,,,
+formal,slow_01_PD,PD,live,reached,99.265974,76.626801,6.132,,,,11,,
+formal,slow_01_PD,PD,live,route_metrics,102.819397,80.180224,6.416,,,,,,
+formal,slow_01_PD,PD,live,reached,102.819469,80.180297,6.416,,,,12,,
+formal,slow_01_PD,PD,live,route_end,102.819487,80.180315,6.416,,,,,,
+formal,slow_01_PD,PD,live,gate_result,102.819503,80.180331,6.416,,,,,,
+formal,slow_01_PD,PD,ui,terminal_plus_1s,103.908225,81.269053,6.5,READY   12 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,slow_02_FF,FF,live,route,18.219289,0.0,0.0,,,,,,
+formal,slow_02_FF,FF,live,reached,21.962419,3.74313,0.3,,,,1,,
+formal,slow_02_FF,FF,live,reached,24.662517,6.443228,0.516,,,,2,,
+formal,slow_02_FF,FF,live,reached,26.958351,8.739062,0.7,,,,3,,
+formal,slow_02_FF,FF,live,reached,29.662471,11.443182,0.916,,,,4,,
+formal,slow_02_FF,FF,live,grip,29.662561,11.443272,0.916,,,,,,
+formal,slow_02_FF,FF,live,gate_onset,42.085192,23.865903,1.91,,,,,,
+formal,slow_02_FF,FF,live,reached,43.41287,25.193581,2.016,,,,5,,
+formal,slow_02_FF,FF,ui,click,43.977597,25.758308,2.054,MOVING   5 / 12,Entry,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_02_FF,FF,ui,patch_focus,43.977723,25.758434,2.054,MOVING   5 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_02_FF,FF,live,rgbd_detection,44.070949,25.85166,2.068,,,,,326,
+formal,slow_02_FF,FF,ui,patch_return,45.717196,27.497907,2.194,MOVING   5 / 12,,7 490 0 575 2.60 pass,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_02_FF,FF,live,revision,45.717866,27.498577,2.2,,,,,,
+formal,slow_02_FF,FF,ui,patch_feedback,45.718556,27.499267,2.194,MOVING   5 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,slow_02_FF,FF,live,reached,50.087537,31.868248,2.55,,,,6,,
+formal,slow_02_FF,FF,live,reached,60.912699,42.69341,3.416,,,,7,,
+formal,slow_02_FF,FF,live,reached,71.734783,53.515494,4.282,,,,8,,
+formal,slow_02_FF,FF,live,reached,78.412384,60.193095,4.816,,,,9,,
+formal,slow_02_FF,FF,live,reached,83.408915,65.189626,5.216,,,,10,,
+formal,slow_02_FF,FF,live,grip,83.409015,65.189726,5.216,,,,,,
+formal,slow_02_FF,FF,live,reached,94.862501,76.643212,6.132,,,,11,,
+formal,slow_02_FF,FF,live,route_metrics,98.412567,80.193278,6.416,,,,,,
+formal,slow_02_FF,FF,live,reached,98.412641,80.193352,6.416,,,,12,,
+formal,slow_02_FF,FF,live,route_end,98.412672,80.193383,6.416,,,,,,
+formal,slow_02_FF,FF,live,gate_result,98.412699,80.19341,6.416,,,,,,
+formal,slow_02_FF,FF,ui,terminal_plus_1s,99.485542,81.266253,6.498,READY   12 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,slow_03_CTC,CTC,live,route,42.590037,0.0,0.0,,,,,,
+formal,slow_03_CTC,CTC,live,reached,46.324173,3.734136,0.3,,,,1,,
+formal,slow_03_CTC,CTC,live,reached,49.026055,6.436018,0.516,,,,2,,
+formal,slow_03_CTC,CTC,live,reached,51.326014,8.735977,0.7,,,,3,,
+formal,slow_03_CTC,CTC,live,reached,54.022649,11.432612,0.916,,,,4,,
+formal,slow_03_CTC,CTC,live,grip,54.022814,11.432777,0.916,,,,,,
+formal,slow_03_CTC,CTC,live,gate_onset,66.451085,23.861048,1.91,,,,,,
+formal,slow_03_CTC,CTC,live,reached,67.774592,25.184555,2.016,,,,5,,
+formal,slow_03_CTC,CTC,ui,click,68.294712,25.704675,2.05,MOVING   5 / 12,Entry,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_03_CTC,CTC,ui,patch_focus,68.294822,25.704785,2.05,MOVING   5 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_03_CTC,CTC,live,rgbd_detection,68.414426,25.824389,2.066,,,,,326,
+formal,slow_03_CTC,CTC,ui,patch_return,69.798561,27.208524,2.172,MOVING   5 / 12,,7 490 0 575 2.60 pass,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_03_CTC,CTC,live,revision,69.799176,27.209139,2.176,,,,,,
+formal,slow_03_CTC,CTC,ui,patch_feedback,69.800087,27.21005,2.172,MOVING   5 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,slow_03_CTC,CTC,live,reached,74.447644,31.857607,2.55,,,,6,,
+formal,slow_03_CTC,CTC,live,reached,85.275727,42.68569,3.416,,,,7,,
+formal,slow_03_CTC,CTC,live,reached,96.099104,53.509067,4.282,,,,8,,
+formal,slow_03_CTC,CTC,live,reached,102.776209,60.186172,4.816,,,,9,,
+formal,slow_03_CTC,CTC,live,reached,107.772791,65.182754,5.216,,,,10,,
+formal,slow_03_CTC,CTC,live,grip,107.772907,65.18287,5.216,,,,,,
+formal,slow_03_CTC,CTC,live,reached,119.225821,76.635784,6.132,,,,11,,
+formal,slow_03_CTC,CTC,live,route_metrics,122.775801,80.185764,6.416,,,,,,
+formal,slow_03_CTC,CTC,live,reached,122.775875,80.185838,6.416,,,,12,,
+formal,slow_03_CTC,CTC,live,route_end,122.775897,80.18586,6.416,,,,,,
+formal,slow_03_CTC,CTC,live,gate_result,122.775913,80.185876,6.416,,,,,,
+formal,slow_03_CTC,CTC,ui,terminal_plus_1s,123.84948,81.259443,6.498,READY   12 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,slow_04_NDO,NDO,live,route,22.311484,0.0,0.0,,,,,,
+formal,slow_04_NDO,NDO,live,reached,26.024752,3.713268,0.3,,,,1,,
+formal,slow_04_NDO,NDO,live,reached,28.724852,6.413368,0.516,,,,2,,
+formal,slow_04_NDO,NDO,live,reached,31.024521,8.713036,0.7,,,,3,,
+formal,slow_04_NDO,NDO,live,reached,33.723828,11.412344,0.916,,,,4,,
+formal,slow_04_NDO,NDO,live,grip,33.723927,11.412443,0.916,,,,,,
+formal,slow_04_NDO,NDO,ui,click,38.24094,15.929456,1.272,MOVING   4 / 12,Entry,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_04_NDO,NDO,ui,patch_focus,38.241105,15.92962,1.272,MOVING   4 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_04_NDO,NDO,live,gate_onset,46.14726,23.835776,1.91,,,,,,
+formal,slow_04_NDO,NDO,live,reached,47.469458,25.157973,2.016,,,,5,,
+formal,slow_04_NDO,NDO,live,rgbd_detection,48.118534,25.80705,2.066,,,,,326,
+formal,slow_04_NDO,NDO,ui,patch_return,49.059461,26.747976,2.138,MOVING   5 / 12,,7 490 0 575 2.60 pass,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,slow_04_NDO,NDO,live,revision,49.060074,26.748589,2.142,,,,,,
+formal,slow_04_NDO,NDO,ui,patch_feedback,49.06152,26.750036,2.138,MOVING   5 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,slow_04_NDO,NDO,live,reached,54.149433,31.837949,2.55,,,,6,,
+formal,slow_04_NDO,NDO,live,reached,64.974132,42.662647,3.416,,,,7,,
+formal,slow_04_NDO,NDO,live,reached,75.796471,53.484986,4.282,,,,8,,
+formal,slow_04_NDO,NDO,live,reached,82.470736,60.159251,4.816,,,,9,,
+formal,slow_04_NDO,NDO,live,reached,87.473577,65.162092,5.216,,,,10,,
+formal,slow_04_NDO,NDO,live,grip,87.473696,65.162212,5.216,,,,,,
+formal,slow_04_NDO,NDO,live,reached,98.920398,76.608913,6.132,,,,11,,
+formal,slow_04_NDO,NDO,live,route_metrics,102.470157,80.158673,6.416,,,,,,
+formal,slow_04_NDO,NDO,live,reached,102.470236,80.158752,6.416,,,,12,,
+formal,slow_04_NDO,NDO,live,route_end,102.470258,80.158774,6.416,,,,,,
+formal,slow_04_NDO,NDO,live,gate_result,102.470277,80.158792,6.416,,,,,,
+formal,slow_04_NDO,NDO,ui,terminal_plus_1s,103.621656,81.310172,6.504,READY   12 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+pilot,pilot_slow02_CTC,CTC,live,route,18.558349,0.0,0.0,,,,,,
+pilot,pilot_slow02_CTC,CTC,live,reached,22.293509,3.735159,0.3,,,,1,,
+pilot,pilot_slow02_CTC,CTC,live,reached,24.989319,6.430969,0.516,,,,2,,
+pilot,pilot_slow02_CTC,CTC,live,reached,27.293455,8.735105,0.7,,,,3,,
+pilot,pilot_slow02_CTC,CTC,live,reached,29.993412,11.435063,0.916,,,,4,,
+pilot,pilot_slow02_CTC,CTC,live,grip,29.993503,11.435154,0.916,,,,,,
+pilot,pilot_slow02_CTC,CTC,live,gate_onset,42.418745,23.860396,1.91,,,,,,
+pilot,pilot_slow02_CTC,CTC,live,reached,43.743318,25.184968,2.016,,,,5,,
+pilot,pilot_slow02_CTC,CTC,live,rgbd_detection,44.38862,25.83027,2.066,,,,,326,
+pilot,pilot_slow02_CTC,CTC,ui,click,48.25837,29.70002,2.372,MOVING   5 / 12,Entry,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+pilot,pilot_slow02_CTC,CTC,ui,patch_focus,48.258489,29.700139,2.372,MOVING   5 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+pilot,pilot_slow02_CTC,CTC,ui,patch_return,49.738184,31.179835,2.488,MOVING   5 / 12,,7 490 0 575 2.60 pass,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+pilot,pilot_slow02_CTC,CTC,live,revision,49.738768,31.180419,2.494,,,,,,
+pilot,pilot_slow02_CTC,CTC,ui,patch_feedback,49.778365,31.220016,2.494,MOVING   5 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+pilot,pilot_slow02_CTC,CTC,live,reached,50.417751,31.859402,2.55,,,,6,,
+pilot,pilot_slow02_CTC,CTC,live,reached,61.24297,42.684621,3.416,,,,7,,
+pilot,pilot_slow02_CTC,CTC,live,reached,72.066581,53.508232,4.282,,,,8,,
+pilot,pilot_slow02_CTC,CTC,live,reached,78.741912,60.183563,4.816,,,,9,,
+pilot,pilot_slow02_CTC,CTC,live,reached,83.740064,65.181715,5.216,,,,10,,
+pilot,pilot_slow02_CTC,CTC,live,grip,83.740145,65.181796,5.216,,,,,,
+pilot,pilot_slow02_CTC,CTC,live,reached,95.192755,76.634406,6.132,,,,11,,
+pilot,pilot_slow02_CTC,CTC,live,route_metrics,98.739729,80.181379,6.416,,,,,,
+pilot,pilot_slow02_CTC,CTC,live,reached,98.739813,80.181464,6.416,,,,12,,
+pilot,pilot_slow02_CTC,CTC,live,route_end,98.739833,80.181484,6.416,,,,,,
+pilot,pilot_slow02_CTC,CTC,live,gate_result,98.73985,80.181501,6.416,,,,,,
+pilot,pilot_slow02_CTC,CTC,ui,terminal_plus_1s,99.864095,81.305745,6.502,READY   12 / 12,,,,,Row 7 updated. Remaining path re-optimized.

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.gz binary
+*.npy binary
+*.stl binary
+*.csv -text
+*.patch -text

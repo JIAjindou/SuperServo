@@ -1,0 +1,4 @@
+mode,n,successes,rate,mean_wall_s,mean_placed_s,mean_clicks,mean_commands,mean_redirects,mean_final_error_mm,mean_motion_rmse_mm,mean_aligned_rmse_mm,mean_target_xy_error_mm
+PD,3,3,1.0,22.483,14.745,8.333,8.333,0.333,2.378,25.408,25.925,2.648
+FF,3,3,1.0,17.585,15.16,8.333,8.333,0,3.373,0.6,0.544,2.13
+CTC,3,3,1.0,17.007,14.717,8,8,0,4.026,0.55,0.071,1.612

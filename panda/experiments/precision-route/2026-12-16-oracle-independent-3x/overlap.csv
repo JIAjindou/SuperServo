@@ -1,0 +1,11 @@
+﻿first,second,shared_xyz,shared_full_rows,identical
+A,PD,5,0,0
+A,CTC,5,1,0
+A,FF,4,0,0
+A,NDO,6,0,0
+PD,CTC,4,1,0
+PD,FF,3,1,0
+PD,NDO,4,2,0
+CTC,FF,2,0,0
+CTC,NDO,4,0,0
+FF,NDO,3,1,0

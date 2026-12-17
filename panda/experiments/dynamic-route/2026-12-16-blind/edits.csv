@@ -1,0 +1,2 @@
+﻿phase,run,mode,revision,row,wall_s,sim_s,old_xyz_mm,new_xyz_mm,distance_mm,old_input_s,new_input_s,old_action,new_action
+formal,blind_01_CTC,CTC,1,7,59.37653670800137,2.9699999999998945,"[490.0, 0.0, 455.0]","[490.0, 0.0, 575.0]",120.0,2.6,2.6,pass,pass

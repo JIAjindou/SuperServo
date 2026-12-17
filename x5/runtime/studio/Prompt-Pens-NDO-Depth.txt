@@ -1,0 +1,4 @@
+In the SuperServo checkout, open the x5/runtime/studio folder.
+Open Pens-NDO-Depth.command once. One ROUTE trial at 1x. GUI only. No files, scripts, prior coordinates or saved plans.
+Click camera views to measure surface XYZ. Use these readings to plan.
+Title switches arms. TCP toggles Ready/Home. Right grips the red handle and maintains both contacts. Left grips high and inserts four pens vertically in one row along X, starting at one end. Run / Update one route per arm phase (X Y Z seconds pass/stop/close/open). Patch future rows as needed. Recover failures. Once all settle, release and Home both arms. Keep trying until automatic success or 180s. Never close, pause or reset. Wait for Trials complete and report score.

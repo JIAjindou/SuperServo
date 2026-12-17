@@ -1,0 +1,11 @@
+task,method,batch,live_score,reviewed_score,live_peak,reviewed_peak,reason,speed_x,depth_queries,max_abs_replay_q_diff,wall_seconds,seconds,execution_wall_s,decisions_submitted,new_routes,route_revisions,changed_points,model_calls,video
+stacked_bridge,Skydive JOG,91801a,35,35,35,35,timeout,3.0,0,NA,180,179.814,46.69541845843196,109,0,0,0,NA,../Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/01_A_2b6d7c3d.mp4
+stacked_bridge,PD,91801a,100,100,100,100,success,3.0,5,NA,48.00014429166913,48.0,29.193998374044895,5,1,0,0,NA,../Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/02_PD_6a6a1989.mp4
+stacked_bridge,PD + FF,91801a,100,100,100,100,success,3.0,5,NA,35.359732874669135,35.36,27.521988917142153,3,1,0,0,NA,../Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/03_FF_5a050267.mp4
+stacked_bridge,CTC,91801a,100,100,100,100,success,3.0,5,NA,33.61910658329725,33.62,27.52200258243829,3,1,0,0,NA,../Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/04_CTC_5af54c7d.mp4
+stacked_bridge,CTC + NDO,91801a,100,100,100,100,success,3.0,5,NA,32.779072125442326,32.78,27.522060750983655,3,1,0,0,NA,../Stacked Bridge/2026-12-16_21-19-43_Stacked Bridge_91801a/05_NDO_880bcb3a.mp4
+narrow_pen_holder,Skydive JOG,91801a,0,0,10,10,timeout,3.0,0,0.0,180,180.0,54.33757317159325,121,0,0,0,NA,../Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/06_A_1cd4917e.mp4
+narrow_pen_holder,PD,91801a,0,0,10,10,timeout,mixed,22,0.0,180,179.88,54.900310709141195,13,7,1,1,NA,../Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/07_PD_4fe62aaa.mp4
+narrow_pen_holder,PD + FF,91801a,0,0,0,80,timeout,mixed,15,0.0,180,179.674,105.73570116788149,15,7,2,4,NA,../Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/08_FF_67d50a61.mp4
+narrow_pen_holder,CTC,91801a,0,0,25,25,timeout,1.0,16,0.0,180,179.856,124.11392191559077,17,8,3,3,NA,../Narrow Pen Holder/2026-12-16_21-25-29_Narrow Pen Holder_91801a/09_CTC_5301a7bb.mp4
+narrow_pen_holder,CTC + NDO,b35b80,10,80,25,80,timeout,1.0,13,0.0,180,179.606,145.22485000070182,13,3,5,5,NA,../Narrow Pen Holder/2026-12-16_22-01-38_Narrow Pen Holder_b35b80/01_NDO_b493e585.mp4

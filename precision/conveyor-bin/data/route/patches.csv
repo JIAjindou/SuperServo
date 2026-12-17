@@ -1,0 +1,7 @@
+sim_s,wall_s,moving,active_row,edited_row,future,old,new
+5.2400000000136435,46.780778124928474,True,1,1,False,"{'xyz': [349.0, -310.0, 115.0], 'seconds': 2.6, 'action': 'flyclose'}","{'xyz': [349.0, -293.0, 115.0], 'seconds': 2.6, 'action': 'flyclose'}"
+5.2400000000136435,46.780778124928474,True,1,2,True,"{'xyz': [349.0, -286.0, 115.0], 'seconds': 0.8, 'action': 'pass'}","{'xyz': [349.0, -269.0, 115.0], 'seconds': 0.8, 'action': 'pass'}"
+5.2400000000136435,46.780778124928474,True,1,3,True,"{'xyz': [349.0, -260.0, 270.0], 'seconds': 1.2, 'action': 'pass'}","{'xyz': [349.0, -245.0, 270.0], 'seconds': 1.2, 'action': 'pass'}"
+10.479999999968177,67.801582749933,True,5,5,False,append,"{'xyz': [349.0, -426.0, 115.0], 'seconds': 2.6, 'action': 'flyclose'}"
+10.479999999968177,67.801582749933,True,5,6,True,append,"{'xyz': [349.0, -402.0, 115.0], 'seconds': 0.8, 'action': 'pass'}"
+10.479999999968177,67.801582749933,True,5,7,True,append,"{'xyz': [349.0, -380.0, 270.0], 'seconds': 1.2, 'action': 'stop'}"

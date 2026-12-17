@@ -1,0 +1,5 @@
+﻿speed,mode,trials,successes,success_rate,physical_completions
+3,NDO,1,0,0.0,0
+3,FF,1,1,1.0,1
+3,PD,1,0,0.0,0
+3,CTC,1,0,0.0,0

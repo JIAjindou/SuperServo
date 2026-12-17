@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.DS_Store
+/panda/results/
+/precision/*/code/results/
+/precision/*/code/models/
+/precision/*/code/payload-route/models/
+/precision/*/data/*/trajectory.csv
+/outputs/
+panda/experiments/**/task.json
+panda/experiments/**/probe.json
+panda/experiments/**/timing.json
+panda/experiments/**/setup_timing.json
+panda/experiments/**/tasks.csv
+panda/experiments/**/recall_probe.py
+panda/experiments/**/verify_recall.py
+
+# Panda console runs from the repository root or panda/
+/results/live_*.jsonl
+/MUJOCO_LOG.TXT
+/panda/MUJOCO_LOG.TXT
+/panda/offline/results/

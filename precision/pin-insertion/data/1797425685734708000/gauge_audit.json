@@ -1,0 +1,18 @@
+{
+  "trial": "1797425685734708000",
+  "measured_clearance_mm": [
+    0.09999942005153843,
+    0.10000057402808368
+  ],
+  "face_visual_xy_error_mm": 0.04262634472714784,
+  "rim_visual_xy_error_mm": 0.15122188457025093,
+  "last_13_frames": {
+    "xy_mm": 44.19082270195664,
+    "shoulder_mm": 51.74063704020401,
+    "wall_excess_mm": 44.07839704257738,
+    "min_open_mm": 39.93089321128019,
+    "success": false
+  },
+  "success": false,
+  "retraction_mm": 45.97187923125949
+}

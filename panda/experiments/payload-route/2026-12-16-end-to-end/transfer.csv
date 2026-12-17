@@ -1,0 +1,3 @@
+﻿run,mode,speed,wall_mm,start_x,start_y,goal_x,goal_y,has_plan,first_plan_sha256,duplicate_full_plan,grab_xy_error,open_xy_error,grab_to_old,open_to_old,grab_to_prev,open_to_prev,localization_pass,highest_mm,nearest_y,nearest_z,nearest_input_s,has_455,has_575,has_600,has_260,old_row7
+b01,NDO,1,393,464,-168,525,236,1,a6ebab4344cd75be5bceb7ab6cf25c97f7b299fcc538b8c173e7ad5b0a78f2a9,0,0.728,0.9,40.6366,49.5864,,,1,490.0,0.0,490.0,1.5,0,0,0,0,0
+b02,FF,1,440,527,-174,451,168,1,53dfeca0b9daa321bd33e777c2bde72cc95c7ce19e3c206b40e98f377efe30c0,0,1.2166,1.0,46.3215,51.225,64.4615,101.2373,1,510.0,0.0,510.0,1.8,0,0,0,0,0

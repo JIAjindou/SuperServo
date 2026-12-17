@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356">
+<rect width="1200" height="356" rx="16" fill="#f5f8fe"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#152845">
+<g transform="translate(18,0)">
+<text y="35" font-weight="700" font-size="22">01   Panda / 10 N load</text>
+<text y="63" fill="#455d7c" font-size="17">Tool tracking RMSE (mm)</text>
+<path d="M0 113H363" stroke="#d6deea"/>
+<text y="97" font-size="17" font-weight="600">JOG + PD</text>
+<rect x="110" y="84" width="48.620" height="14" fill="#b64b21"/>
+<text x="363" y="97" text-anchor="end" font-size="17">5.086</text>
+<text y="136" font-size="17" font-weight="600">PD</text>
+<rect x="110" y="123" width="181.000" height="14" fill="#8499b6"/>
+<text x="363" y="136" text-anchor="end" font-size="17">18.934</text>
+<text y="175" font-size="17" font-weight="600">PD + FF</text>
+<rect x="110" y="162" width="12.273" height="14" fill="#8499b6"/>
+<text x="363" y="175" text-anchor="end" font-size="17">1.284</text>
+<text y="214" font-size="17" font-weight="600">CTC</text>
+<rect x="110" y="201" width="20.716" height="14" fill="#8499b6"/>
+<text x="363" y="214" text-anchor="end" font-size="17">2.167</text>
+<text y="253" font-size="17" font-weight="600">SuperServo</text>
+<rect x="110" y="240" width="1.271" height="14" fill="#215cdf"/>
+<text x="363" y="253" text-anchor="end" font-size="17">0.133</text>
+<path d="M0 275H363" stroke="#d6deea"/>
+<text y="307" font-size="23" font-weight="700" fill="#215cdf">97.4% lower RMSE</text>
+<text y="333" font-size="16" fill="#455d7c">SuperServo vs. JOG + PD</text>
+</g>
+<g transform="translate(418,0)">
+<text y="35" font-weight="700" font-size="22">02   X5 / Task score</text>
+<text y="63" fill="#455d7c" font-size="17">Mean reviewed score (out of 100)</text>
+<path d="M0 113H363" stroke="#d6deea"/>
+<text y="97" font-size="17" font-weight="600">JOG + PD</text>
+<rect x="110" y="84" width="19.005" height="14" fill="#b64b21"/>
+<text x="363" y="97" text-anchor="end" font-size="17">10.5</text>
+<text y="136" font-size="17" font-weight="600">PD</text>
+<rect x="110" y="123" width="181.000" height="14" fill="#8499b6"/>
+<text x="363" y="136" text-anchor="end" font-size="17">100.0</text>
+<text y="175" font-size="17" font-weight="600">PD + FF</text>
+<rect x="110" y="162" width="181.000" height="14" fill="#8499b6"/>
+<text x="363" y="175" text-anchor="end" font-size="17">100.0</text>
+<text y="214" font-size="17" font-weight="600">CTC</text>
+<rect x="110" y="201" width="181.000" height="14" fill="#8499b6"/>
+<text x="363" y="214" text-anchor="end" font-size="17">100.0</text>
+<text y="253" font-size="17" font-weight="600">SuperServo</text>
+<rect x="110" y="240" width="181.000" height="14" fill="#215cdf"/>
+<text x="363" y="253" text-anchor="end" font-size="17">100.0</text>
+<path d="M0 275H363" stroke="#d6deea"/>
+<text y="307" font-size="23" font-weight="700" fill="#215cdf">+89.5 points</text>
+<text y="333" font-size="16" fill="#455d7c">SuperServo vs. JOG + PD</text>
+</g>
+<g transform="translate(818,0)">
+<text y="35" font-weight="700" font-size="22">03   X5 / Interaction</text>
+<text y="63" fill="#455d7c" font-size="17">Mean GUI submissions per trial</text>
+<path d="M0 113H363" stroke="#d6deea"/>
+<text y="97" font-size="17" font-weight="600">JOG + PD</text>
+<rect x="110" y="84" width="181.000" height="14" fill="#b64b21"/>
+<text x="363" y="97" text-anchor="end" font-size="17">58.75</text>
+<text y="136" font-size="17" font-weight="600">PD</text>
+<rect x="110" y="123" width="16.174" height="14" fill="#8499b6"/>
+<text x="363" y="136" text-anchor="end" font-size="17">5.25</text>
+<text y="175" font-size="17" font-weight="600">PD + FF</text>
+<rect x="110" y="162" width="16.945" height="14" fill="#8499b6"/>
+<text x="363" y="175" text-anchor="end" font-size="17">5.50</text>
+<text y="214" font-size="17" font-weight="600">CTC</text>
+<rect x="110" y="201" width="14.634" height="14" fill="#8499b6"/>
+<text x="363" y="214" text-anchor="end" font-size="17">4.75</text>
+<text y="253" font-size="17" font-weight="600">SuperServo</text>
+<rect x="110" y="240" width="16.174" height="14" fill="#215cdf"/>
+<text x="363" y="253" text-anchor="end" font-size="17">5.25</text>
+<path d="M0 275H363" stroke="#d6deea"/>
+<text y="307" font-size="23" font-weight="700" fill="#215cdf">91.1% fewer submissions</text>
+<text y="333" font-size="16" fill="#455d7c">SuperServo vs. JOG + PD</text>
+</g>
+</g></svg>

@@ -1,0 +1,2 @@
+run,mode,success,wall_s,placed_s,sim_s,clicks,commands,redirects,grasp,cross_samples,min_cross_center_z_mm,final_error_mm,fault,tracking_rmse_mm,aligned_rmse_mm,motion_rmse_mm,target_xy_error_mm,top_clicks
+pilot01,CTC,1,17.848,15.74,17.8,8,8,0,1,2,434.34,1.916,,0.367,0.071,0.55,2.648,"175,177 304,185"

@@ -1,0 +1,26 @@
+[
+  {
+    "part": "prefix_1.mp4",
+    "approx_start_wall_s": 0.7751513750008598,
+    "duration_s": 53.858333,
+    "approx_gap_after_s": 1.1797014160002988
+  },
+  {
+    "part": "prefix_2.mp4",
+    "approx_start_wall_s": 55.81318579100116,
+    "duration_s": 5.448333,
+    "approx_gap_after_s": 1.1928912089991197
+  },
+  {
+    "part": "prefix_3.mp4",
+    "approx_start_wall_s": 62.45441000000028,
+    "duration_s": 0.79,
+    "approx_gap_after_s": 1.2518492909993801
+  },
+  {
+    "part": "window.mp4",
+    "approx_start_wall_s": 64.49625929099966,
+    "duration_s": 54.571667,
+    "approx_gap_after_s": null
+  }
+]

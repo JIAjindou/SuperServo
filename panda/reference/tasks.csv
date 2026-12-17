@@ -1,0 +1,13 @@
+task,mode,force_N,onset_s,rmse_mm,loaded_rmse_mm,placement_mm,lifted,crossed,success,fault
+payload,PD,10,3.092,23.4057,29.5792,0.9584,True,True,True,
+payload,FF,10,2.988,1.006,1.5139,1.1503,True,True,True,
+payload,CTC,10,2.99,1.1722,2.0535,0.5155,True,True,True,
+payload,NDO,10,2.988,0.1123,0.1289,0.2637,True,True,True,
+payload,PD,0,3.092,23.6699,30.2453,0.7867,True,True,True,
+payload,FF,0,2.988,0.6793,0.7436,1.2399,True,True,True,
+payload,CTC,0,2.99,0.4818,0.7631,0.4946,True,True,True,
+payload,NDO,0,2.988,0.0613,0.0424,0.1467,True,True,True,
+precision,PD,0,,23.6655,,0.8948,True,True,True,
+precision,FF,0,,0.5353,,0.5958,True,True,True,
+precision,CTC,0,,0.0652,,0.1287,True,True,True,
+precision,NDO,0,,0.0377,,0.113,True,True,True,

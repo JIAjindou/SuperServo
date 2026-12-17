@@ -1,0 +1,13 @@
+{
+  "min_gap_mm": 0.09999874767772532,
+  "max_facet_gap_mm": 0.10000143102202053,
+  "max_radial_gap_mm": 0.10433916468455173,
+  "aligned_max_overlap_mm": 2.920627670266474e-06,
+  "inner_offset_mm": 0.09000000000000001,
+  "inner_overlap_mm": 0.0,
+  "outer_offset_mm": 0.11,
+  "outer_overlap_mm": 0.009940924762359,
+  "rotation_one_deg_overlap_mm": 0.7375063896433547,
+  "overtravel_overlap_mm": 0.1000029206276874,
+  "solid_mass_kg": 0.47021724779545926
+}

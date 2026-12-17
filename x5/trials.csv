@@ -1,0 +1,16 @@
+batch,complete_batch,method,task,live_score,reviewed_score,live_reason,success,success_wall_s,success_sim_s,unique_tubes_lifted,recorded_wall_s,recorded_sim_s,speed_x,submitted_decisions,path_submissions,online_edits,video_from_results
+2026-12-16_19-22-34_Build Bridge_08a94a,1,Skydive JOG,build_bridge,0,0,timeout,0,NA,NA,NA,180,179.918,mixed,83,63,0,Build Bridge/2026-12-16_19-22-34_Build Bridge_08a94a/01_A_3a254564.mp4
+2026-12-16_19-22-34_Build Bridge_08a94a,1,PD,build_bridge,90,90,timeout,0,NA,NA,NA,180,180.0,mixed,7,6,0,Build Bridge/2026-12-16_19-22-34_Build Bridge_08a94a/02_PD_a82fdf0b.mp4
+2026-12-16_19-22-34_Build Bridge_08a94a,1,PD + FF,build_bridge,100,100,success,1,80.97995487507433,80.98,NA,80.97995487507433,80.98,3.0,6,4,0,Build Bridge/2026-12-16_19-22-34_Build Bridge_08a94a/03_FF_24ca798e.mp4
+2026-12-16_19-22-34_Build Bridge_08a94a,1,CTC,build_bridge,100,100,success,1,68.94977270718664,68.95,NA,68.94977270718664,68.95,3.0,5,3,0,Build Bridge/2026-12-16_19-22-34_Build Bridge_08a94a/04_CTC_773407ad.mp4
+2026-12-16_19-22-34_Build Bridge_08a94a,1,CTC + NDO,build_bridge,100,100,success,1,79.45791616663337,79.43,NA,79.45791616663337,79.43,3.0,5,3,0,Build Bridge/2026-12-16_19-22-34_Build Bridge_08a94a/05_NDO_ed174a3a.mp4
+2026-12-16_18-33-38_Fill Egg Holder_a26a35,1,Skydive JOG,fill_egg_holder,0,0,timeout,0,NA,NA,NA,180,179.292,1,64,48,0,Fill Egg Holder/2026-12-16_18-33-38_Fill Egg Holder_a26a35/01_A_53c6a200.mp4
+2026-12-16_18-33-38_Fill Egg Holder_a26a35,1,PD,fill_egg_holder,0,40,timeout,0,NA,NA,NA,180,177.872,1,16,14,11,Fill Egg Holder/2026-12-16_18-33-38_Fill Egg Holder_a26a35/02_PD_a50fc27b.mp4
+2026-12-16_18-33-38_Fill Egg Holder_a26a35,1,PD + FF,fill_egg_holder,10,40,timeout,0,NA,NA,NA,180,179.666,1,9,5,2,Fill Egg Holder/2026-12-16_18-33-38_Fill Egg Holder_a26a35/03_FF_7071c046.mp4
+2026-12-16_18-33-38_Fill Egg Holder_a26a35,1,CTC,fill_egg_holder,40,90,timeout,0,NA,NA,NA,180,177.984,1,9,6,3,Fill Egg Holder/2026-12-16_18-33-38_Fill Egg Holder_a26a35/04_CTC_84e1d44e.mp4
+2026-12-16_18-33-38_Fill Egg Holder_a26a35,1,CTC + NDO,fill_egg_holder,10,100,timeout,1,171.087,170.89,NA,180,179.804,1,18,9,6,Fill Egg Holder/2026-12-16_18-33-38_Fill Egg Holder_a26a35/05_NDO_d2f18077.mp4
+2026-12-16_19-04-02_Insert Tubes_0794ac,1,Skydive JOG,insert_tubes,0,0,timeout,0,NA,NA,0,180,179.894,mixed,63,47,0,Insert Tubes/2026-12-16_19-04-02_Insert Tubes_0794ac/01_A_230d9492.mp4
+2026-12-16_19-04-02_Insert Tubes_0794ac,1,PD,insert_tubes,0,2,timeout,0,NA,NA,2,180,179.912,mixed,9,8,0,Insert Tubes/2026-12-16_19-04-02_Insert Tubes_0794ac/02_PD_fe9e2327.mp4
+2026-12-16_19-04-02_Insert Tubes_0794ac,1,PD + FF,insert_tubes,0,3,timeout,0,NA,NA,3,180,179.978,mixed,13,11,1,Insert Tubes/2026-12-16_19-04-02_Insert Tubes_0794ac/03_FF_37fc986e.mp4
+2026-12-16_19-04-02_Insert Tubes_0794ac,1,CTC,insert_tubes,0,3,timeout,0,NA,NA,3,180,179.608,mixed,12,9,0,Insert Tubes/2026-12-16_19-04-02_Insert Tubes_0794ac/04_CTC_87d79cf9.mp4
+2026-12-16_19-04-02_Insert Tubes_0794ac,1,CTC + NDO,insert_tubes,0,3,timeout,0,NA,NA,3,180,178.692,1.5,6,4,0,Insert Tubes/2026-12-16_19-04-02_Insert Tubes_0794ac/05_NDO_3dc9a897.mp4

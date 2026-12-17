@@ -1,0 +1,3 @@
+sim_s,wall_s,moving,active_row,edited_row,future,old,new
+5.70000000001584,210.37499525025487,True,4,5,True,append,"{'xyz': [519.3, 3.73, 200.0], 'seconds': 1.8, 'action': 'stop'}"
+7.302000000023489,216.74784325016662,True,5,6,True,append,"{'xyz': [519.3, 3.73, 125.0], 'seconds': 1.3, 'action': 'stop'}"

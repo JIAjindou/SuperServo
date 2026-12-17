@@ -1,0 +1,6 @@
+﻿mode,n,avoided,avoidance_rate,success_rate,gate_collisions,trials_with_revision
+PD,1,1,1.0,1.0,0,1
+FF,1,1,1.0,1.0,0,1
+CTC,1,1,1.0,1.0,0,1
+NDO,1,1,1.0,1.0,0,1
+ALL,4,4,1.0,1.0,0,4

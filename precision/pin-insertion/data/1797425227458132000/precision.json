@@ -1,0 +1,9 @@
+{
+  "Twin": {
+    "xy_mm": 221.13589642023365,
+    "shoulder_mm": 9.900000000000006,
+    "wall_excess_mm": 220.1423694322946,
+    "min_open_mm": 80.0,
+    "success": false
+  }
+}

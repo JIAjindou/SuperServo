@@ -1,0 +1,6 @@
+{
+ "carry":{"start":[490,-200],"goal":[490,200],"wall":320,"limit":90},
+ "payload":{"start":[512,-165],"goal":[522,231],"wall":298,"limit":240},
+ "precision":{"start":[523,-225],"goal":[503,213],"wall":320,"limit":240},
+ "dynamic":{"start":[490,-200],"goal":[490,200],"wall":320,"limit":420}
+}

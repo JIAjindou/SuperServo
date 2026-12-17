@@ -1,0 +1,13 @@
+task,run,file,sha256,mouse_clicks,ui_click_targets
+payload,b3_01,experiments/payload-route/2026-12-16-end-to-end-3x/formal/b3_01/ui.jsonl,e600d9f2b3ba841d26368fc59463fb459f10e3272d5ede2be24accb3ab9e109f,1,Text
+payload,b3_02,experiments/payload-route/2026-12-16-end-to-end-3x/formal/b3_02/ui.jsonl,9cd0f0d3b7bd28679b100cf2695f4099a749dd167828bae3c01591152d0e35a6,1,Text
+payload,b3_03,experiments/payload-route/2026-12-16-end-to-end-3x/formal/b3_03/ui.jsonl,22ccf51351268ff6cce9b17e0b7eb39d1b630529e2b9c3c054be604b32a3e889,3,Text|Pause|Resume
+payload,b3_04,experiments/payload-route/2026-12-16-end-to-end-3x/formal/b3_04/ui.jsonl,45e580a9e9aa1a8b96e3746f0816c732573de97f9002ca904515d50e1429b411,2,Text|Text
+precision,ind3_01,experiments/precision-route/2026-12-16-oracle-independent-3x/formal/ind3_01/ui.jsonl,f1b73849ccbb09903ccd1219d390e10c8d646c470adcf2e62bb4178c75edb9a2,2,Text|Text
+precision,ind3_02,experiments/precision-route/2026-12-16-oracle-independent-3x/formal/ind3_02/ui.jsonl,1445d4b70702c6559e7e047cab1e91f868e774766729f40b7b168b1365e75fbb,2,Text|Text
+precision,ind3_03,experiments/precision-route/2026-12-16-oracle-independent-3x/formal/ind3_03/ui.jsonl,c25ce3f37c1637102f6649cb03c34a441b9a3931cca59cf4a43b31094ab2b95e,1,Text
+precision,ind3_04,experiments/precision-route/2026-12-16-oracle-independent-3x/formal/ind3_04/ui.jsonl,d437f5df6c4c0ac3d2efdafb57dbb05377760231f95ff44aea43b716e99350e3,1,Text
+dynamic,slow_01_PD,experiments/dynamic-route/2026-12-16-slow/formal/slow_01_PD/ui.jsonl,0128988ad7c8cc1ebf2e3e76acca2c2b06f401b80b89c7f885e8ea9aa2113e1d,1,Entry
+dynamic,slow_02_FF,experiments/dynamic-route/2026-12-16-slow/formal/slow_02_FF/ui.jsonl,c136ddddd1af794c3510ea29e12f74c4f04f4bd1e7280deb8bc13bba21fc9705,1,Entry
+dynamic,slow_03_CTC,experiments/dynamic-route/2026-12-16-slow/formal/slow_03_CTC/ui.jsonl,1b5253240ac4ea1894d807e85ec8c816f0058aae1859304f9a089bbb88c158bb,1,Entry
+dynamic,slow_04_NDO,experiments/dynamic-route/2026-12-16-slow/formal/slow_04_NDO/ui.jsonl,c2226b9850ef48925168397d0009b81433d0b65b2f80de7fbece8ad4ea1437e4,1,Entry

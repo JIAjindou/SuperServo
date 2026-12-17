@@ -1,0 +1,8 @@
+﻿speed,mode,trials,successes,success_rate
+1,PD,1,1,1.0
+1,FF,1,1,1.0
+1,CTC,1,1,1.0
+3,PD,1,1,1.0
+3,FF,1,1,1.0
+3,CTC,1,1,1.0
+3,NDO,1,1,1.0

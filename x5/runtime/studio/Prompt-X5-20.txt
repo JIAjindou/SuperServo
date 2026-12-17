@@ -1,0 +1,12 @@
+In the SuperServo checkout, open the x5/runtime/studio folder.
+Open Run-X5-20.command once. Finish all 20 trials, five per task. X5 GUI only. No scripts, files or saved plans.
+
+1. Left: transfer all four eggs one by one in one route. Keep the lid open and recover displaced eggs first. Once all are seated, Home left. Right: close via the orange handle along the hinge arc in one route.
+2. Left: insert all three upright tubes in separate holes in one route. Grip high. Measure opposite rim edges and average XY. Align the tube bottom, descend vertically, seat fully and release. If blocked, lift and remeasure.
+3. Use one left route for both upright piers and the beam. Align piers along X about 100 mm apart. Center the ivory beam level across both tops. Keep the gap clear and verify stability.
+4. Right: grasp the red handle and verify both contacts. Hold throughout. Left: remeasure the cup and insert all four pens upright side by side in one route. Grip high. Release the handle only after all pens settle.
+
+JOG first. Click Ready, step, directions and grip buttons. Observe after each click.
+Next 4 ROUTE trials: title switches arms, TCP toggles Ready/Home. Start with Ready. Use three views and surface clicks to measure. Independently submit ONE complete multi-object route per arm phase via Run / Update. Use 2-64 rows of X Y Z seconds action (mm, 0.2-10 s, pass/stop/close/open). Adjust Speed as needed.
+
+Monitor during motion. To correct a future row, enter its number and replacement in Patch, press Enter. Recover failures. Release and Home both arms. Continue until automatic success or 180 s. Never pause, reset or end early. Report scores in English.

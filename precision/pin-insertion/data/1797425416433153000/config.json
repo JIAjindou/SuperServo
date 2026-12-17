@@ -1,0 +1,22 @@
+{
+  "model": "Skydive desktop",
+  "task": "metal insert",
+  "controller": "CTC + NDO",
+  "observation": "TOP RGB-D, front, side and wrist RGB; each 960x720",
+  "speed": "ROUTE seconds x1, max 0.30 m/s, 1.5 m/s^2",
+  "method": "Skydive ROUTE with click-based visual measurements",
+  "model_trace": "external",
+  "layout": 6,
+  "wrist_rgb": true,
+  "single_part": true,
+  "substeps": 64,
+  "clearance_mm": 0.5,
+  "motion_limit_s": 14,
+  "defer_hd": true,
+  "preview": true,
+  "dt_s": 0.002,
+  "physics_dt_s": 3.125e-05,
+  "initial_qpos_sha256": "d6da12bf613fcf99aa58432c9baac855d68957f93e75d9175177ef7f14d5c11e",
+  "hd_views": true,
+  "visual_gauge": true
+}

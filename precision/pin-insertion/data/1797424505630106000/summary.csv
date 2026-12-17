@@ -1,0 +1,2 @@
+success,attempts,failed_attempts,task_wall_s,task_sim_s,execution_wall_s,execution_sim_s,model_calls,path_submissions,retry_submissions,rejected_submissions,online_edits,online_replans,modified_points,initial_points,first_submission_wall_s,first_planning_s,inference_s,images,input_tokens,output_tokens,cost_usd
+True,1,0,145.31462925020605,20.031999999742304,57.19533279212192,20.031999999742304,NA,5,0,0,0,NA,0,2,87.7621134580113,NA,NA,NA,NA,NA,NA

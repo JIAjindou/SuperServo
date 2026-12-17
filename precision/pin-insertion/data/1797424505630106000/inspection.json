@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "object": "Twin",
+  "peak_lift_mm": 88.12325630031154,
+  "first_fixture_contact_sim_s": 15.1620625,
+  "max_overlap_mm": 0.000128672647,
+  "samples": 10016,
+  "substeps": 641024,
+  "route_sizes": [
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "video": [
+    3634,
+    145.36
+  ],
+  "precision": {
+    "Twin": {
+      "xy_mm": 0.0486368712683975,
+      "shoulder_mm": 1.4887415460407283e-06,
+      "wall_excess_mm": -0.45315876640265884,
+      "min_open_mm": 79.99999993607673,
+      "success": true
+    }
+  }
+}

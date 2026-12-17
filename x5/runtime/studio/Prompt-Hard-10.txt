@@ -1,0 +1,5 @@
+In the SuperServo checkout, open the x5/runtime/studio folder.
+Open Run-Hard-10.command once. Finish 10 trials via GUI only. No scripts, files or reused plans.
+Stacked Bridge: Left builds two upright two-block towers along X about 100 mm apart, clear of Home. Let both settle, then center the ivory beam across them. Lift and retreat clear before Home.
+Narrow Pen Holder: Right holds the red handle with both contacts throughout insertion. Left remeasures the opening, grips high and seats four upright pens in one X row, starting at one end. Release handle after settling.
+Each task: JOG first, click Ready, step, directions and grip. Then 4 ROUTE trials. Title switches arms, TCP toggles Ready/Home. Use views and depth clicks. Plan one full route per arm phase in Run / Update. Rows: X Y Z seconds action (mm, pass/stop/close/open). Adjust speed as needed. Monitor and Patch future rows during motion. Recover, release, Home both arms. Keep trying until automatic success or 180 s. Never pause, reset or end early. Report scores in English.

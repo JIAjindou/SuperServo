@@ -1,0 +1,74 @@
+﻿phase,run,mode,source,event,wall_s,wall_from_route_s,sim_s,state,target,patch,row_number,height_mm,message
+formal,01_PD,PD,live,route,17.994586,0.0,0.0,,,,,,
+formal,01_PD,PD,live,reached,18.291879,0.297293,0.3,,,,1,,
+formal,01_PD,PD,live,reached,18.507814,0.513228,0.516,,,,2,,
+formal,01_PD,PD,live,reached,18.691776,0.69719,0.7,,,,3,,
+formal,01_PD,PD,live,reached,18.908006,0.91342,0.916,,,,4,,
+formal,01_PD,PD,live,grip,18.908184,0.913598,0.916,,,,,,
+formal,01_PD,PD,live,gate_onset,19.991688,1.997102,2.0,,,,,,
+formal,01_PD,PD,live,reached,20.007649,2.013063,2.016,,,,5,,
+formal,01_PD,PD,live,rgbd_detection,20.171635,2.177048,2.18,,,,,334,
+formal,01_PD,PD,live,reached,20.54237,2.547784,2.55,,,,6,,
+formal,01_PD,PD,live,gate_result,21.34605,3.351464,3.354,,,,,,
+formal,01_PD,PD,live,fault,21.346121,3.351535,3.354,,,,,,Moving gate collision. Reset.
+formal,01_PD,PD,ui,click,22.339081,4.344495,3.354,STOPPED   6 / 12,Entry,,,,Moving gate collision. Reset.
+formal,01_PD,PD,ui,patch_focus,22.339219,4.344633,3.354,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+formal,01_PD,PD,ui,terminal_plus_1s,22.424857,4.430271,3.354,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+formal,02_FF,FF,live,route,18.765017,0.0,0.0,,,,,,
+formal,02_FF,FF,live,reached,19.062542,0.297526,0.3,,,,1,,
+formal,02_FF,FF,live,reached,19.278502,0.513485,0.516,,,,2,,
+formal,02_FF,FF,live,reached,19.462598,0.697581,0.7,,,,3,,
+formal,02_FF,FF,live,reached,19.678401,0.913384,0.916,,,,4,,
+formal,02_FF,FF,live,grip,19.678605,0.913589,0.916,,,,,,
+formal,02_FF,FF,live,gate_onset,20.673313,1.908297,1.91,,,,,,
+formal,02_FF,FF,live,reached,20.778723,2.013707,2.016,,,,5,,
+formal,02_FF,FF,live,rgbd_detection,20.810472,2.045456,2.048,,,,,328,
+formal,02_FF,FF,live,reached,21.312726,2.547709,2.55,,,,6,,
+formal,02_FF,FF,live,gate_result,22.018573,3.253556,3.256,,,,,,
+formal,02_FF,FF,live,fault,22.018649,3.253632,3.256,,,,,,Moving gate collision. Reset.
+formal,02_FF,FF,ui,terminal_plus_1s,23.148718,4.383701,3.256,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+formal,02_FF,FF,ui,click,24.506943,5.741927,3.256,STOPPED   6 / 12,Entry,,,,Moving gate collision. Reset.
+formal,02_FF,FF,ui,patch_focus,24.507094,5.742078,3.256,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+formal,03_CTC,CTC,live,route,19.003257,0.0,0.0,,,,,,
+formal,03_CTC,CTC,live,reached,19.301806,0.298548,0.3,,,,1,,
+formal,03_CTC,CTC,live,reached,19.517755,0.514498,0.516,,,,2,,
+formal,03_CTC,CTC,live,reached,19.702178,0.698921,0.7,,,,3,,
+formal,03_CTC,CTC,live,reached,19.91776,0.914503,0.916,,,,4,,
+formal,03_CTC,CTC,live,grip,19.917852,0.914595,0.916,,,,,,
+formal,03_CTC,CTC,live,gate_onset,20.911966,1.908709,1.91,,,,,,
+formal,03_CTC,CTC,live,reached,21.017692,2.014435,2.016,,,,5,,
+formal,03_CTC,CTC,live,rgbd_detection,21.047398,2.044141,2.044,,,,,327,
+formal,03_CTC,CTC,live,reached,21.552092,2.548834,2.55,,,,6,,
+formal,03_CTC,CTC,live,gate_result,22.266135,3.262878,3.264,,,,,,
+formal,03_CTC,CTC,live,fault,22.266271,3.263014,3.264,,,,,,Moving gate collision. Reset.
+formal,03_CTC,CTC,ui,terminal_plus_1s,23.388266,4.385009,3.264,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+formal,03_CTC,CTC,ui,click,27.442091,8.438834,3.264,STOPPED   6 / 12,Entry,,,,Moving gate collision. Reset.
+formal,03_CTC,CTC,ui,patch_focus,27.442227,8.438969,3.264,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+formal,04_NDO,NDO,live,route,17.157021,0.0,0.0,,,,,,
+formal,04_NDO,NDO,live,reached,17.456346,0.299326,0.3,,,,1,,
+formal,04_NDO,NDO,live,reached,17.671924,0.514903,0.516,,,,2,,
+formal,04_NDO,NDO,live,reached,17.856075,0.699055,0.7,,,,3,,
+formal,04_NDO,NDO,live,reached,18.071956,0.914935,0.916,,,,4,,
+formal,04_NDO,NDO,live,grip,18.072053,0.915032,0.916,,,,,,
+formal,04_NDO,NDO,live,gate_onset,19.066008,1.908987,1.91,,,,,,
+formal,04_NDO,NDO,live,reached,19.172015,2.014994,2.016,,,,5,,
+formal,04_NDO,NDO,live,rgbd_detection,19.22902,2.071999,2.072,,,,,331,
+formal,04_NDO,NDO,live,reached,19.706198,2.549178,2.55,,,,6,,
+formal,04_NDO,NDO,live,gate_result,20.420241,3.26322,3.264,,,,,,
+formal,04_NDO,NDO,live,fault,20.420321,3.2633,3.264,,,,,,Moving gate collision. Reset.
+formal,04_NDO,NDO,ui,terminal_plus_1s,21.549134,4.392114,3.264,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+formal,04_NDO,NDO,ui,click,23.040954,5.883933,3.264,STOPPED   6 / 12,Entry,,,,Moving gate collision. Reset.
+formal,04_NDO,NDO,ui,patch_focus,23.041093,5.884072,3.264,STOPPED   6 / 12,,,,,Moving gate collision. Reset.
+pilot,pilot_CTC,CTC,live,route,41.273724,0.0,0.0,,,,,,
+pilot,pilot_CTC,CTC,live,reached,41.632702,0.358978,0.3,,,,1,,
+pilot,pilot_CTC,CTC,live,reached,41.848094,0.57437,0.516,,,,2,,
+pilot,pilot_CTC,CTC,live,reached,42.032095,0.758371,0.7,,,,3,,
+pilot,pilot_CTC,CTC,live,reached,42.247901,0.974177,0.916,,,,4,,
+pilot,pilot_CTC,CTC,live,grip,42.247988,0.974263,0.916,,,,,,
+pilot,pilot_CTC,CTC,live,gate_onset,43.243719,1.969995,1.91,,,,,,
+pilot,pilot_CTC,CTC,live,reached,43.348233,2.074509,2.016,,,,5,,
+pilot,pilot_CTC,CTC,live,rgbd_detection,43.389037,2.115313,2.056,,,,,329,
+pilot,pilot_CTC,CTC,live,reached,43.882574,2.60885,2.55,,,,6,,
+pilot,pilot_CTC,CTC,live,gate_result,44.597083,3.323359,3.264,,,,,,
+pilot,pilot_CTC,CTC,live,fault,44.597156,3.323432,3.264,,,,,,Moving gate collision. Reset.
+pilot,pilot_CTC,CTC,ui,terminal_plus_1s,45.658299,4.384575,3.264,STOPPED   6 / 12,,,,,Moving gate collision. Reset.

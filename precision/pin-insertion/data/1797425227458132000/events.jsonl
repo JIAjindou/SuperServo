@@ -1,0 +1,5 @@
+{"event": "start", "timestamp_ns": 1797425227764666000, "wall_s": 1.8666032701730728e-05, "sim_s": 0.0, "attempt": 1, "sim": 0.0, "wall": 1.8666032701730728e-05}
+{"event": "frame", "timestamp_ns": 1797425228682996000, "wall_s": 0.9183573750779033, "sim_s": 0.0, "attempt": 1, "sim": 0.0, "wall": 0.9183573750779033}
+{"event": "ready", "timestamp_ns": 1797425228852485000, "wall_s": 1.0878484160639346, "sim_s": 0.0, "attempt": 1, "ui": "codex/payload-route c8bf1dd + task adapter", "views": ["top", "front", "side", "wrist"], "display_size": [520, 390], "sim": 0.0, "wall": 1.0878484160639346}
+{"event": "attempt_end", "timestamp_ns": 1797425231314584000, "wall_s": 3.549968666397035, "sim_s": 0.0, "attempt": 1, "success": false, "sim": 0.0, "wall": 3.549968666397035}
+{"event": "end", "timestamp_ns": 1797425231314690000, "wall_s": 3.5500738751143217, "sim_s": 0.0, "attempt": 1, "success": false, "sim": 0.0, "wall": 3.5500738751143217}

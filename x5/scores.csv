@@ -1,0 +1,6 @@
+method,fill_egg_holder,insert_tubes,build_bridge,total_300,mean_100,successes,trials
+Skydive JOG,0,0,0,0,0.0,0,3
+PD,40,2,90,132,44.0,0,3
+PD + FF,40,3,100,143,47.67,1,3
+CTC,90,3,100,193,64.33,1,3
+CTC + NDO,100,3,100,203,67.67,2,3

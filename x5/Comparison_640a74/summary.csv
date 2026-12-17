@@ -1,0 +1,9 @@
+task,phase,scope,trials,successes,mean_reviewed_score,mean_recorded_wall_s,mean_execution_wall_s,mean_other_wall_s,mean_decisions_submitted,mean_new_routes,mean_revisions,mean_route_submissions,mean_changed_points,mean_first_accepted_route_submit_s,mean_completion_wall_s
+Eggs,Previous,All,5,1,54.0,180.0,119.0425,60.9575,23.2,2.4,4.4,6.8,4.4,17.307,171.087
+Eggs,Previous,ROUTE,4,1,67.5,180.0,139.0459,40.9541,13.0,3.0,5.5,8.5,5.5,17.307,171.087
+Eggs,Latest,All,5,4,80.0,98.5294,44.2836,54.2458,20.4,1.6,0.6,2.2,0.6,11.6598,78.1617
+Eggs,Latest,ROUTE,4,4,100.0,78.1617,47.1514,31.0103,7.0,2.0,0.75,2.75,0.75,11.6598,78.1617
+Tubes,Previous,All,5,0,2.4,180.0,106.6495,73.3505,24.0,7.0,0.0,7.0,0.0,9.6221,NA
+Tubes,Previous,ROUTE,4,0,3.0,180.0,121.9284,58.0716,11.5,8.75,0.0,8.75,0.0,9.6221,NA
+Tubes,Latest,All,5,4,80.4,71.1285,25.8983,45.2302,11.4,0.8,0.0,0.8,0.0,18.0401,43.9106
+Tubes,Latest,ROUTE,4,4,100.0,43.9106,26.6006,17.31,4.0,1.0,0.0,1.0,0.0,18.0401,43.9106

@@ -1,0 +1,7 @@
+mode,rise_mm,delay_s,edits,hit,success,min_cube_gap_mm,peak_mm,end_s,reason
+CTC,0,,0,False,True,99.49,454.6,16.7,
+CTC,155,,0,True,False,-0.05,449.8,8.388,Moving gate collision. Reset.
+CTC,155,1.0,1,False,True,29.78,555.0,16.7,
+CTC,155,2.5,1,False,True,12.73,563.1,16.7,
+CTC,155,3.5,1,True,False,-0.03,477.8,8.388,Moving gate collision. Reset.
+CTC,155,4.0,1,True,False,-0.05,450.1,8.388,Moving gate collision. Reset.

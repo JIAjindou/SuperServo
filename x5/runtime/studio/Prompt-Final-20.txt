@@ -1,0 +1,8 @@
+In SuperServo/x5/runtime/studio open Run-Final-20.command once. Complete all 20 trials via GUI only. No scripts, files or reused plans.
+
+1. Left seats four eggs individually. Keep lid open until all settle. Home left, then right closes lid via orange handle.
+2. Left grips three tubes high and inserts each vertically into a separate hole. Lift and realign if blocked.
+3. Left stacks four blocks into two towers along X about 100 mm apart. Let both settle, center beam across tops and retreat clear.
+4. Right holds red handle with both contacts. Left inserts four pens upright in one X row. Release handle once all settle.
+
+Each task starts with JOG. Click Ready, step, directions and grip. Next four ROUTE trials: title switches arms, TCP toggles Ready/Home. Use views and surface clicks. Plan one full route per arm phase via Run / Update. Patch future rows as needed. Release and Home both arms. Recover until automatic success or 180s. Never pause, reset or close. Report all scores.

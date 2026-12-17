@@ -1,0 +1,91 @@
+{
+  "nonce": "bfce8569ee09f66872a71cbf5c28cc4161be67c19216417f2784b1d185c2e925",
+  "order": [
+    [
+      "NDO",
+      "FF",
+      "PD",
+      "CTC"
+    ],
+    [
+      "CTC",
+      "PD",
+      "FF",
+      "NDO"
+    ],
+    [
+      "PD",
+      "NDO",
+      "CTC",
+      "FF"
+    ],
+    [
+      "FF",
+      "CTC",
+      "NDO",
+      "PD"
+    ]
+  ],
+  "runs": {
+    "prec3_01": {
+      "mode": "NDO",
+      "start": [
+        517,
+        -237
+      ],
+      "goal": [
+        455,
+        206
+      ],
+      "wall": 320
+    },
+    "prec3_02": {
+      "mode": "FF",
+      "start": [
+        447,
+        -185
+      ],
+      "goal": [
+        480,
+        163
+      ],
+      "wall": 320
+    },
+    "prec3_03": {
+      "mode": "PD",
+      "start": [
+        525,
+        -203
+      ],
+      "goal": [
+        525,
+        202
+      ],
+      "wall": 320
+    },
+    "prec3_04": {
+      "mode": "CTC",
+      "start": [
+        505,
+        -168
+      ],
+      "goal": [
+        525,
+        164
+      ],
+      "wall": 320
+    },
+    "pilot_prec3": {
+      "mode": "NDO",
+      "start": [
+        490,
+        -200
+      ],
+      "goal": [
+        490,
+        200
+      ],
+      "wall": 320
+    }
+  }
+}

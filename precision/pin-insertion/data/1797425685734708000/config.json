@@ -1,0 +1,22 @@
+{
+  "model": "Skydive desktop",
+  "task": "metal insert",
+  "controller": "PD",
+  "observation": "TOP RGB-D, front, side and wrist RGB; each 960x720",
+  "speed": "upstream Jog envelope",
+  "method": "Skydive Jog + PD with click-based visual measurements",
+  "model_trace": "external",
+  "layout": 5,
+  "wrist_rgb": true,
+  "single_part": true,
+  "substeps": 64,
+  "clearance_mm": 0.1,
+  "motion_limit_s": null,
+  "defer_hd": true,
+  "preview": true,
+  "dt_s": 0.002,
+  "physics_dt_s": 3.125e-05,
+  "initial_qpos_sha256": "e58d5ff1e2250a96307996825beedc8feb2172a242ee8e90024cfd93954eb4b7",
+  "hd_views": true,
+  "visual_gauge": true
+}

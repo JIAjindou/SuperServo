@@ -1,0 +1,69 @@
+﻿phase,run,mode,source,event,wall_s,wall_from_route_s,sim_s,state,target,patch,row_number,height_mm,message
+formal,blind_01_CTC,CTC,live,route,22.233881,0.0,0.0,,,,,,
+formal,blind_01_CTC,CTC,live,reached,25.986961,3.75308,0.3,,,,1,,
+formal,blind_01_CTC,CTC,live,reached,28.686831,6.45295,0.516,,,,2,,
+formal,blind_01_CTC,CTC,live,reached,30.985996,8.752115,0.7,,,,3,,
+formal,blind_01_CTC,CTC,live,reached,33.686667,11.452786,0.916,,,,4,,
+formal,blind_01_CTC,CTC,live,grip,33.686751,11.45287,0.916,,,,,,
+formal,blind_01_CTC,CTC,live,reached,47.435543,25.201662,2.016,,,,5,,
+formal,blind_01_CTC,CTC,live,gate_onset,48.837667,26.603786,2.128,,,,,,
+formal,blind_01_CTC,CTC,live,rgbd_detection,50.755558,28.521677,2.28,,,,,326,
+formal,blind_01_CTC,CTC,live,reached,54.112167,31.878286,2.55,,,,6,,
+formal,blind_01_CTC,CTC,ui,click,54.883326,32.649445,2.606,MOVING   6 / 12,Entry,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_focus,54.88349,32.649609,2.606,MOVING   6 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.682201,36.44832,2.91,MOVING   6 / 12,,7,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.682365,36.448484,2.91,MOVING   6 / 12,,7 ,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.682404,36.448523,2.91,MOVING   6 / 12,,7 4,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.682442,36.448561,2.91,MOVING   6 / 12,,7 49,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.682466,36.448586,2.91,MOVING   6 / 12,,7 490,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.682492,36.448611,2.91,MOVING   6 / 12,,7 490 ,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.682771,36.44889,2.91,MOVING   6 / 12,,7 490 0,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.688316,36.454435,2.91,MOVING   6 / 12,,7 490 0 ,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.688441,36.45456,2.91,MOVING   6 / 12,,7 490 0 5,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.688471,36.45459,2.91,MOVING   6 / 12,,7 490 0 57,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739151,36.50527,2.916,MOVING   6 / 12,,7 490 0 575,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739276,36.505395,2.916,MOVING   6 / 12,,7 490 0 575 ,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739322,36.505441,2.916,MOVING   6 / 12,,7 490 0 575 2,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739347,36.505466,2.916,MOVING   6 / 12,,7 490 0 575 2.,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739368,36.505487,2.916,MOVING   6 / 12,,7 490 0 575 2.6,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739389,36.505508,2.916,MOVING   6 / 12,,7 490 0 575 2.60,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739409,36.505528,2.916,MOVING   6 / 12,,7 490 0 575 2.60 ,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739431,36.50555,2.916,MOVING   6 / 12,,7 490 0 575 2.60 p,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.739469,36.505588,2.916,MOVING   6 / 12,,7 490 0 575 2.60 pa,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.746116,36.512235,2.916,MOVING   6 / 12,,7 490 0 575 2.60 pas,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_write,58.814557,36.580676,2.922,MOVING   6 / 12,,7 490 0 575 2.60 pass,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_return,59.375913,37.142032,2.964,MOVING   6 / 12,,7 490 0 575 2.60 pass,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,live,revision,59.376537,37.142656,2.97,,,,,,
+formal,blind_01_CTC,CTC,ui,patch_write,59.377066,37.143185,2.964,MOVING   6 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.
+formal,blind_01_CTC,CTC,ui,patch_feedback,59.377299,37.143418,2.964,MOVING   6 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,blind_01_CTC,CTC,live,reached,64.936103,42.702222,3.416,,,,7,,
+formal,blind_01_CTC,CTC,live,reached,75.761013,53.527132,4.282,,,,8,,
+formal,blind_01_CTC,CTC,live,reached,82.436835,60.202954,4.816,,,,9,,
+formal,blind_01_CTC,CTC,live,reached,87.436903,65.203022,5.216,,,,10,,
+formal,blind_01_CTC,CTC,live,grip,87.436991,65.20311,5.216,,,,,,
+formal,blind_01_CTC,CTC,live,reached,98.887221,76.65334,6.132,,,,11,,
+formal,blind_01_CTC,CTC,live,route_metrics,102.436906,80.203025,6.416,,,,,,
+formal,blind_01_CTC,CTC,live,reached,102.436986,80.203105,6.416,,,,12,,
+formal,blind_01_CTC,CTC,live,route_end,102.437004,80.203123,6.416,,,,,,
+formal,blind_01_CTC,CTC,live,gate_result,102.437019,80.203138,6.416,,,,,,
+formal,blind_01_CTC,CTC,ui,terminal_plus_1s,103.525423,81.291542,6.5,READY   12 / 12,,,,,Row 7 updated. Remaining path re-optimized.
+formal,blind_02_CTC,CTC,live,route,11.198601,0.0,0.0,,,,,,
+formal,blind_02_CTC,CTC,live,reached,14.945206,3.746605,0.3,,,,1,,
+formal,blind_02_CTC,CTC,live,reached,17.646166,6.447566,0.516,,,,2,,
+formal,blind_02_CTC,CTC,live,reached,19.942244,8.743643,0.7,,,,3,,
+formal,blind_02_CTC,CTC,live,reached,22.644471,11.445871,0.916,,,,4,,
+formal,blind_02_CTC,CTC,live,grip,22.64457,11.445969,0.916,,,,,,
+formal,blind_02_CTC,CTC,live,gate_onset,36.066849,24.868248,1.99,,,,,,
+formal,blind_02_CTC,CTC,live,reached,36.394455,25.195855,2.016,,,,5,,
+formal,blind_02_CTC,CTC,live,reached,43.065545,31.866945,2.55,,,,6,,
+formal,blind_02_CTC,CTC,live,reached,53.89111,42.69251,3.416,,,,7,,
+formal,blind_02_CTC,CTC,live,reached,64.719011,53.52041,4.282,,,,8,,
+formal,blind_02_CTC,CTC,live,reached,71.39518,60.19658,4.816,,,,9,,
+formal,blind_02_CTC,CTC,live,reached,76.39152,65.192919,5.216,,,,10,,
+formal,blind_02_CTC,CTC,live,grip,76.391667,65.193066,5.216,,,,,,
+formal,blind_02_CTC,CTC,live,reached,87.840899,76.642298,6.132,,,,11,,
+formal,blind_02_CTC,CTC,live,route_metrics,91.395351,80.196751,6.416,,,,,,
+formal,blind_02_CTC,CTC,live,reached,91.395455,80.196855,6.416,,,,12,,
+formal,blind_02_CTC,CTC,live,route_end,91.395475,80.196874,6.416,,,,,,
+formal,blind_02_CTC,CTC,live,gate_result,91.395491,80.19689,6.416,,,,,,
+formal,blind_02_CTC,CTC,ui,terminal_plus_1s,92.461977,81.263376,6.496,READY   12 / 12,,,,,12 waypoints  |  6.416 s planned  |  Grey rows locked. Green curve = remaining path.

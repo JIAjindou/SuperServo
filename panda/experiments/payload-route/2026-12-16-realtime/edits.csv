@@ -1,0 +1,2 @@
+﻿phase,run,mode,revision_no,at_sim_s,first_editable,row,old_x_mm,old_y_mm,old_z_mm,new_x_mm,new_y_mm,new_z_mm,distance_mm,old_seconds,new_seconds,old_action,new_action
+pilot,pilot_rt_NDO,NDO,1,2.322,1,13,490.0,200.0,455.0,500.0,200.0,455.0,10.0,2.5,2.5,pass,pass

@@ -1,0 +1,10 @@
+﻿task,trial,strict,physical,execution_wall_s,total_wall_s,final_error_mm,clicks,motion_rmse_mm,full_rmse_mm,load_rmse_mm,min_margin_mm,min_cube_gap_mm,avoidance_success,fault,source
+carry,earlier,0,0,40.623599,48.908043,,99,9.717548,5.176089,,,,,,history/carry_earlier.csv
+carry,previous,0,1,92.019906,100.457065,10.006042,216,9.756382,4.822066,,,,,,history/carry.csv
+carry,repeat,0,0,2.7398535,17.7625885,,1,15.26394482,15.26394482,,,,,IK infeasible near [ 0.55449948 -0.40548067  0.52110243],carry/summary.csv
+payload,previous,1,1,59.37517504,68.64046693,4.18556445,82,9.43466934,5.70102531,5.12862177,,,,,history/payload.csv
+payload,repeat,1,1,69.98712508,79.99017596,4.41367203,43,11.89704691,8.03875503,5.04364391,,,,,payload/summary.csv
+precision,previous,1,1,68.81549879,72.69502759,0.57953035,46,8.1523068,5.29930026,,0.44286433,,,,history/precision.csv
+precision,repeat,1,1,79.7997185,84.47452068,0.22179326,39,9.38127446,5.84260681,,0.84472634,,,,precision/summary.csv
+dynamic,previous,1,1,203.27954829,207.73727131,7.2636721,22,13.49492401,13.00055959,,,23.74876885,1,,history/dynamic.csv
+dynamic,repeat,1,1,188.71141292,191.54694605,2.19816496,122,14.68823882,14.10907397,,,16.16304938,1,,dynamic/summary.csv

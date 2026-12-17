@@ -1,0 +1,11 @@
+﻿group,task,n,strict_successes,strict_percent,physical_completions,physical_percent
+paired,carry,2,0,0.0,1,50.0
+paired,payload,2,2,100.0,2,100.0
+paired,precision,2,2,100.0,2,100.0
+paired,dynamic,2,2,100.0,2,100.0
+paired,overall,8,6,75.0,7,87.5
+all_attempts,carry,3,0,0.0,1,33.3333
+all_attempts,payload,2,2,100.0,2,100.0
+all_attempts,precision,2,2,100.0,2,100.0
+all_attempts,dynamic,2,2,100.0,2,100.0
+all_attempts,overall,9,6,66.6667,7,77.7778

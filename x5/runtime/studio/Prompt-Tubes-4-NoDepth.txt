@@ -1,0 +1,7 @@
+In the SuperServo checkout, open the x5/runtime/studio folder.
+
+Open Tubes-4-NoDepth.command once. Complete all 4 ROUTE trials at 3x. GUI only. Use three views, TCP and grip feedback. Never click camera views or use scripts, files or prior coordinates.
+
+Left arm only. Click TCP for Ready. Grip each tube high, lift clear, align its bottom over a separate hole, lower vertically, seat fully and release. If blocked, lift and realign.
+
+Plan all three tubes afresh each trial. Run / Update rows: X Y Z seconds action (mm, pass/stop/close/open). Patch future rows as needed. Home after all three settle. Keep trying until automatic success or 180s. Never pause, reset or close. Wait for Trials complete and report all four scores.

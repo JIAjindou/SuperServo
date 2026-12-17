@@ -1,0 +1,5 @@
+Fixed prompt: prompt.txt, UTF-8, final newline trimmed in composer. No task-specific coordinate hints or interventions.
+Pilot excluded. Three cyclic blocks: PD FF CTC | FF CTC PD | CTC PD FF.
+New trial GUI per run, controller hidden, mode locked. No Demo, no scripted robot commands. Default 1.2 s per movement.
+Trial outcome: grasp with both contacts, lifted cube crosses wall without fault, released near target and final lift reaches READY/PLACED. Stop if STOPPED, agent abandons or 90 s after first click. No retry within an episode via reset. Missing UI delivery before any robot action is a setup issue.
+Duration: first GUI click until final observed READY/PLACED after lift, STOPPED or failure cutoff. Count all clicks received by PANDA, commands and in-flight redirects separately. Log all attempts. Descriptive pilot comparison only.
