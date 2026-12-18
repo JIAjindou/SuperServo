@@ -10,6 +10,7 @@ SuperServo combines computed torque control (CTC) with a nonlinear disturbance o
 |---|---|---|
 | Panda | Calibrated RGB-D and a joint arm–gripper plan. Encoder feedback drives a nominal robot model. | [Servo](../panda/sensors/servo.py) |
 | Conveyor and insertion | Desktop trials use camera views, depth queries and robot telemetry. Replays supply recorded tool references and gripper commands. | [Desktop control](../precision/conveyor-bin/code/sky_gpu.py) · [Conveyor replay](../precision/conveyor-bin/code/compare_bin.py) |
+| Dual-arm bottle opening | Sky uses four camera views, calibrated TOP depth clicks and robot readouts. The replay executes two recorded ROUTE batches with joint encoders and command-torque NDO. | [Task and scoring](../precision/bottle-cap/README.md) · [Recorded commands](../precision/bottle-cap/route.txt) |
 | X5 | ROUTE supports depth queries. The console displays gripper width and dual contact. The controller uses the simulation model for arm inertia and bias compensation. | [Control](../x5/runtime/studio/control.py) · [Console](../x5/runtime/studio/console3d.py) |
 
 ### SuperServo checks on Apple silicon

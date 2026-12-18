@@ -95,9 +95,9 @@ void main(){
 }"""
 
 class Studio:
-    def __init__(self,m,preview=False,keep_size=False,hd=False):
+    def __init__(self,m,preview=False,keep_size=False,hd=False,background=None):
         self.conveyor=mj.mj_name2id(m,mj.mjtObj.mjOBJ_BODY,'Conveyor')>=0
-        self.metal=mj.mj_name2id(m,mj.mjtObj.mjOBJ_BODY,'Twin')>=0
+        self.metal=background is not None or mj.mj_name2id(m,mj.mjtObj.mjOBJ_BODY,'Twin')>=0
         c=self.ctx=gl.create_standalone_context(require=330)
         c.enable(gl.DEPTH_TEST)
         self.m=m
@@ -157,6 +157,7 @@ class Studio:
                     if mat.name=='bed':metal,rough,glow=.08,.78,-1
                     else:metal,rough,glow=.78,.27,-.1
             self.add(j,v,n,np.zeros((len(v),2)),f,white,col,metal,rough,glow)
+        if background is not None:background(self,white)
         if self.metal:return
         for name,file in [('gpu','graphics-card-with-fans-6af50057'),('mainboard','atx-motherboard-7794769f')]:
             scene=trimesh.load_scene(Path('assets/gpu')/(file+'.glb'),process=False)

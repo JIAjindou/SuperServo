@@ -67,9 +67,9 @@ The interactive console starts in ROUTE mode with SuperServo and 10× command sp
 | Precision | 1.60 s | 0.73 mm | Placed |
 | Moving gate | 1.50 s | 83.85 mm | Missed target |
 
-## 02 · [Conveyor picking and precision insertion](precision/README.md)
+## 02 · [Conveyor picking, precision insertion and bottle opening](precision/README.md)
 
-Run `deactivate` if the Panda environment is active. Replay the same visual plan on four controllers. Use a separate Python 3.11 environment for MuJoCo 4.1.0. The three commands are independent.
+Run `deactivate` if the Panda environment is active. Replay the same visual plan on four controllers. Use a separate Python 3.11 environment for MuJoCo 4.1.0. The three comparison tasks and the SuperServo bottle replay run independently.
 
 ```bash
 python3.11 -m venv .venv-precision
@@ -78,10 +78,11 @@ python -m pip install -r precision/pin-insertion/code/requirements.txt
 python precision/replay.py pin
 python precision/replay.py double
 python precision/replay.py belt
+python precision/replay.py cap
 deactivate
 ```
 
-On Windows, use `py -3.11` or your Python 3.11 executable in the first line. The solver runs 64 physics substeps per control tick. Allow several minutes per case on CPU.
+On Windows, use `py -3.11` or your Python 3.11 executable in the first line. The conveyor and insertion comparisons use 64 physics substeps per control tick. Allow several minutes per case on CPU.
 
 | Recorded shared plan | PD | PD + FF | CTC | SuperServo |
 |---|---:|---:|---:|---:|
@@ -90,6 +91,8 @@ On Windows, use `py -3.11` or your Python 3.11 executable in the first line. The
 | [Two dowels, 0.1 mm clearance](precision/double-dowel/reference/metrics.csv) | Miss | Miss | Miss | Seated |
 
 Layout matters. The other two octagonal poses gave different outcomes. See [all layouts and scoring rules](precision/README.md). The replays hold the commands fixed. The live desktop comparisons also change how the agent interacts with the robot.
+
+**[Dual-arm bottle opening](precision/bottle-cap/README.md).** One Panda lifts a free bottle while the other unscrews the cap in a single turn. The recorded Sky plan runs in 10.6 s of simulation time with SuperServo. Use `python precision/bottle-cap/code/run.py --ui` for a fresh trial with RGB-D measurements and queued ROUTE commands.
 
 ## 03 · [Dual-arm X5 evaluation](x5/README.md)
 

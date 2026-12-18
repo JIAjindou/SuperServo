@@ -1,4 +1,4 @@
-"""Run a four-controller physics replay in a fresh output directory."""
+"""Run a physics replay in a fresh output directory."""
 import argparse
 import csv
 from datetime import datetime
@@ -8,7 +8,7 @@ import sys
 
 BASE = Path(__file__).resolve().parent
 PIN = {"5": "1797424505630106000", "4": "1797425262672345000", "6": "1797425416433153000"}
-SUITES = {"pin": "pin-insertion", "double": "double-dowel", "belt": "conveyor-bin"}
+SUITES = {"pin": "pin-insertion", "double": "double-dowel", "belt": "conveyor-bin", "cap": "bottle-cap"}
 
 
 def rows(path):
@@ -49,6 +49,9 @@ def main():
     if not __debug__:
         parser.error("Assertions must be enabled for reference checks")
     code = BASE / SUITES[args.case] / "code"
+    if args.case == "cap":
+        subprocess.run([sys.executable, "run.py"], cwd=code, check=True)
+        return
     dest = code / "results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     print("Output:", dest, flush=True)
 

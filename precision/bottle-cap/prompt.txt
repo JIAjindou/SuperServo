@@ -1,0 +1,3 @@
+Use only the PANDA / DUAL CAP ROUTE window and its four camera views, TOP depth clicks and robot readouts. Do not read files or previous routes. Work quickly. Lift the blue bottle with one arm and unscrew the orange right-hand cap one turn with the other. Finish holding both separately.
+Plan in two batches. After Run ROUTE, immediately plan and submit the next batch while the arms move using Queue next ROUTE. If already READY, use Run ROUTE. Click Finish trial after execution.
+Rows: L or R, X Y Z (mm), absolute yaw (degrees, CCW positive), seconds (0.2–10), pass/stop/close/open. Arms start together. Close/open add 0.7 s. Limits: 300 mm/s, 3 rad/s, 1500 mm/s², 10 rad/s².
