@@ -6,7 +6,8 @@
 
 *Can a robot do more with the same foundation model when it follows the plan more precisely?*
 
-[![Report](https://img.shields.io/badge/Technical_report-PDF-b31b1b)](https://jiajindou.com/precise-control/SuperServo.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.28275-b31b1b)](https://arxiv.org/abs/2612.28275)
+[![PDF](https://img.shields.io/badge/Paper-PDF-454e59)](https://arxiv.org/pdf/2612.28275)
 [![Project](https://img.shields.io/badge/Project-Website-1455ce)](https://jiajindou.com/precise-control/)
 [![Video](https://img.shields.io/badge/Robot-Demos-008887)](https://jiajindou.com/precise-control/#home)
 [![License](https://img.shields.io/badge/License-Apache_2.0-6240ad)](LICENSE)
@@ -120,8 +121,10 @@ Project code is released under [Apache-2.0](LICENSE). The Franka Panda model com
   title = {{SuperServo}: How Can Precise System 0 Empower System 2 for Robotics?},
   author = {Jia, Jindou and An, Tuo and Zuo, Kuangji and Yu, Zhuoyuan and Li, Jingliang and Lyu, Bofan and Bai, Jiaqi and Dong, Jiahua and Yang, Jianfei},
   year = {2026},
-  howpublished = {Technical report},
-  url = {https://jiajindou.com/precise-control/}
+  eprint = {2612.28275},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.28275}
 }
 ```
 
