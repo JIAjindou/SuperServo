@@ -20,6 +20,10 @@ Jingliang Li · Bofan Lyu · Jiaqi Bai · Jiahua Dong · Jianfei Yang<sup>†</s
 
 SuperServo combines smooth trajectory planning with precise motion control. A visual agent proposes a sequence of 3D waypoints. A polynomial planner turns them into timed position, velocity and acceleration references. A computed-torque controller with a disturbance observer tracks the motion at 500 Hz. The agent can revise the remaining waypoints while the arm moves. The nonlinear disturbance observer (NDO) uses the joint torque command after saturation. See the [controller inputs and validation results](docs/reproduction.md#controller-inputs-and-validation).
 
+![Twelve simulation tasks. Panda performs transport, payload handling, precision placement and moving gate traversal. Precision tasks include conveyor picking, octagonal pin insertion, dual dowels and dual-arm bottle opening. X5 packs eggs, inserts tubes, builds a stacked bridge and fills a narrow pen holder.](docs/tasks.webp)
+
+**12 tasks across three suites.** The images show [Panda](panda/README.md) and [precision](precision/README.md) replays and [scripted X5 simulations](x5/runtime/studio/test_full_route.py). See the results below for trial outcomes.
+
 ![SuperServo vs. JOG + PD across tracking, task score and GUI submissions](docs/overview.svg)
 
 **Compared with JOG + PD**, SuperServo reduced tracking RMSE under a 10 N load by **97.4%**. In the earlier [640a74 batch](x5/Full_640a74/trials.csv) across four dual-arm tasks, it scored **89.5 points higher** on average while requiring **91.1% fewer GUI submissions**.
