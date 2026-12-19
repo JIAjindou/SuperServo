@@ -1,0 +1,58 @@
+{
+  "metric": "quarter turns on U and R",
+  "minimum": 6,
+  "commanded": 6,
+  "solved_and_placed": true,
+  "optimal": true,
+  "total_s": 54.009573292016285,
+  "sim_s": 15.708000000013934,
+  "execution_wall_s": 20.648651708004763,
+  "other_wall_s": 33.36092158401152,
+  "segments": [
+    {
+      "move": "Lift",
+      "start_s": 7.132086708996212,
+      "duration_s": 0.8247669160191435
+    },
+    {
+      "move": "Inspect",
+      "start_s": 8.5923765420157,
+      "duration_s": 8.25763383298181
+    },
+    {
+      "move": "R'",
+      "start_s": 40.25083687499864,
+      "duration_s": 1.1060361670097336
+    },
+    {
+      "move": "U'",
+      "start_s": 41.41776862498955,
+      "duration_s": 1.726302916998975
+    },
+    {
+      "move": "R'",
+      "start_s": 43.20051841699751,
+      "duration_s": 1.7752520829963032
+    },
+    {
+      "move": "U'",
+      "start_s": 45.03269824999734,
+      "duration_s": 1.6912679999950342
+    },
+    {
+      "move": "R'",
+      "start_s": 46.78200454200851,
+      "duration_s": 1.7725364579819143
+    },
+    {
+      "move": "U'",
+      "start_s": 48.612486375001026,
+      "duration_s": 1.768345209013205
+    },
+    {
+      "move": "Place",
+      "start_s": 51.61882004200015,
+      "duration_s": 1.7265101250086445
+    }
+  ]
+}

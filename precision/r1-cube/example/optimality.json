@@ -1,0 +1,7 @@
+{
+  "metric": "quarter turns on U and R",
+  "minimum": 6,
+  "commanded": 6,
+  "solved_and_placed": true,
+  "optimal": true
+}

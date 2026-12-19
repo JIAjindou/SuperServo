@@ -1,0 +1,9 @@
+results/
+MUJOCO_LOG.TXT
+__pycache__/
+.ruff_cache/
+
+/lite.urdf
+/meshes/
+/linen.png
+/curtain.png

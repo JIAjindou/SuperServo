@@ -1,0 +1,5 @@
+{
+  "wall": 7.086416290985653,
+  "confirmed": 7.429576124995947,
+  "prompt": "Use only R1 Lite Cube Lab. Solve from scratch as fast as possible in the fewest U/R quarter turns. Click cube top, Pick from RGB-D, Run ROUTE, then Flip & inspect. Read the camera net and immediately run your shortest candidate as one ROUTE. Place and Run ROUTE to return upright to the start. Finish trial. No files, code, other apps or previous solutions."
+}
