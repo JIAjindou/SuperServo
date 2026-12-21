@@ -6,8 +6,7 @@
 
 *Can a robot do more with the same foundation model when it follows the plan more precisely?*
 
-[![arXiv](https://img.shields.io/badge/arXiv-2612.28275-b31b1b)](https://arxiv.org/abs/2612.28275)
-[![PDF](https://img.shields.io/badge/Paper-PDF-454e59)](https://arxiv.org/pdf/2612.28275)
+[![Paper on alphaXiv](https://img.shields.io/badge/Paper-alphaXiv-b31b1b)](https://www.alphaxiv.org/pdf/2612.superservo)
 [![Project](https://img.shields.io/badge/Project-Website-1455ce)](https://jiajindou.com/precise-control/)
 [![Video](https://img.shields.io/badge/Robot-Demos-008887)](https://jiajindou.com/precise-control/#home)
 [![License](https://img.shields.io/badge/License-Apache_2.0-6240ad)](LICENSE)
